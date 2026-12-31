@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title desc">
+  <title id="title">Zhaoxuan Wang | Artificial Intelligence Student</title>
+  <desc id="desc">A dark indigo header with a subtle network of connected nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a32"/><stop offset="1" stop-color="#1b3651"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#6ee7d9"/><stop offset="1" stop-color="#92b9ff"/></linearGradient>
+    <pattern id="dots" width="27" height="27" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d5ebff" opacity=".13"/></pattern>
+  </defs>
+  <rect width="1200" height="292" rx="20" fill="url(#bg)"/>
+  <rect x="710" width="490" height="292" rx="20" fill="url(#dots)"/>
+  <g fill="none" stroke="#88b8e0" stroke-width="1.5" opacity=".42">
+    <path d="M768 82 862 42 957 101 1080 64 1142 151 1066 232 950 203 850 253 780 169 768 82M862 42 850 253M957 101 950 203M768 82 957 101 780 169 950 203 1142 151 1080 64M850 253 1066 232"/>
+  </g>
+  <g fill="#78b9d8"><circle cx="768" cy="82" r="6"/><circle cx="862" cy="42" r="5"/><circle cx="957" cy="101" r="7"/><circle cx="1080" cy="64" r="6"/><circle cx="1142" cy="151" r="7"/><circle cx="1066" cy="232" r="6"/><circle cx="950" cy="203" r="7"/><circle cx="850" cy="253" r="5"/><circle cx="780" cy="169" r="6"/></g>
+  <rect x="68" y="59" width="76" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="68" y="113" fill="#95c9e6" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" letter-spacing="3">HELLO, I'M</text>
+  <text x="64" y="186" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">Zhaoxuan Wang</text>
+  <text x="69" y="230" fill="#c9d9ed" font-family="Arial, Helvetica, sans-serif" font-size="25">Artificial Intelligence Student · UCAS</text>
+</svg>
